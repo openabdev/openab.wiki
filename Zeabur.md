@@ -1,4 +1,8 @@
 
+To customize your configuration, edit `config.toml` in the file explorer:
+
+<img width="819" height="495" alt="image" src="https://github.com/user-attachments/assets/dc32c011-e956-4102-bf03-1c64d9221d5b" />
+
 
 ## Minimal Config for Zeabur 
 
